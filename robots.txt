@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://oldclassicgames.no/sitemap.xml
